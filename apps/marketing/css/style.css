@@ -218,3 +218,5 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.75rem); }
 .legal-doc th, .legal-doc td { border: 1px solid var(--light-gray); padding: 0.65rem 0.85rem; text-align: left; vertical-align: top; }
 .legal-doc th { background: var(--white); font-weight: 600; color: var(--midnight); }
 .legal-doc code { font-family: var(--font-mono); font-size: 0.9em; background: var(--white); padding: 0.1rem 0.35rem; border-radius: 3px; }
+
+.legal-doc p a, .legal-doc strong a { color: var(--ocean); text-decoration: underline; }
